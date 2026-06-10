@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        style="@style/text_30"
+        android:layout_marginTop="@dimen/_60sdp"
+        android:layout_marginBottom="@dimen/_40sdp"
+        android:text="Login Here"
+        />
+
+    <TextView
+        style="@style/text_20"
+        android:text="Welcome Back You've\n been missed!"
+    />
+
+    <EditText
+        android:id="@+id/login_email"
+        style="@style/edit_15"
+        android:layout_marginTop="@dimen/_60sdp"
+        android:hint="Email"
+        android:inputType="textEmailAddress"
+        />
+
+    <EditText
+        android:id="@+id/login_password"
+        style="@style/edit_15"
+        android:layout_marginTop="@dimen/_20sdp"
+        android:hint="Password"
+        android:inputType="textPassword"
+        />
+
+
+    <TextView
+        android:id="@+id/forget_password"
+        style="@style/text_18"
+        android:textColor="@color/blue"
+        android:gravity="right"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:text="Forget Your Password?"
+        />
+
+
+    <TextView
+        android:id="@+id/create_new_account"
+        style="@style/text_18"
+        android:gravity="center"
+        android:layout_marginTop="@dimen/_50sdp"
+        android:text="Create New Account"
+        />
+
+    <Button
+        android:id="@+id/button_sign_in"
+        style="@style/button_20"
+        android:textSize="@dimen/_20sdp"
+        app:backgroundTint="@null"
+        android:text="Sign In"
+        />
+</LinearLayout>
